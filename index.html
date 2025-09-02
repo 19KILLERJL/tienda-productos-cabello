@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos para el Cabello - Estilista</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #FDFBF5;
+            color: #4A4A4A;
+        }
+        .card {
+            background-color: #FFFFFF;
+            border: 1px solid #EAEAEA;
+            border-radius: 1rem;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+            transition: all 0.3s ease-in-out;
+            padding: 1.5rem;
+            text-align: center;
+        }
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -2px rgb(0 0 0 / 0.1);
+        }
+    </style>
+</head>
+<body class="antialiased">
+    <div class="container mx-auto p-4 md:p-8 max-w-7xl">
+
+        <header class="text-center mb-12 md:mb-16">
+            <h1 class="text-4xl md:text-5xl font-bold text-gray-800 mb-2">Selección de Productos para tu Cabello</h1>
+            <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                Como estilista, he seleccionado cuidadosamente una gama de productos de alta, media y baja gama, diseñados para nutrir, fortalecer y embellecer tu cabello.
+            </p>
+        </header>
+
+        <main>
+            <section class="mb-12 md:mb-16">
+                <h2 class="text-3xl font-bold text-gray-800 text-center mb-8">✨ Gama Alta</h2>
+                <p class="text-center text-gray-600 max-w-3xl mx-auto mb-10">
+                    Estos productos son la cúspide del cuidado capilar, formulados con los ingredientes más innovadores y concentrados. Ofrecen resultados de salón en casa, reparando profundamente y transformando la textura del cabello.
+                </p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="card">
+                        <img src="https://placehold.co/400x400/D4B48A/FFFFFF?text=Serum+Premium" class="w-full h-auto rounded-lg mb-4" alt="Imagen de Serum Premium">
+                        <h3 class="text-xl font-semibold mb-2">Serum de Rejuvenecimiento Capilar</h3>
+                        <p class="text-gray-600 mb-4">
+                            Un elixir ultra-concentrado que restaura la vitalidad, el brillo y la suavidad desde la primera aplicación. Ideal para cabellos dañados o maduros.
+                        </p>
+                        <p class="text-2xl font-bold text-gray-800">$1,500 MXN</p>
+                    </div>
+                    <div class="card">
+                        <img src="https://placehold.co/400x400/D4B48A/FFFFFF?text=Mascarilla+Exclusiva" class="w-full h-auto rounded-lg mb-4" alt="Imagen de Mascarilla Exclusiva">
+                        <h3 class="text-xl font-semibold mb-2">Mascarilla de Nutrición Profunda</h3>
+                        <p class="text-gray-600 mb-4">
+                            Una fórmula rica en antioxidantes y proteínas que repara la fibra capilar, dejando el cabello sedoso, fuerte y manejable.
+                        </p>
+                        <p class="text-2xl font-bold text-gray-800">$1,200 MXN</p>
+                    </div>
+                    <div class="card">
+                        <img src="https://placehold.co/400x400/D4B48A/FFFFFF?text=Shampoo+Purificante" class="w-full h-auto rounded-lg mb-4" alt="Imagen de Shampoo Purificante">
+                        <h3 class="text-xl font-semibold mb-2">Shampoo Purificante y Revitalizante</h3>
+                        <p class="text-gray-600 mb-4">
+                            Limpia suavemente el cuero cabelludo, eliminando impurezas sin resecar. Perfecto para mantener el cabello sano y ligero.
+                        </p>
+                        <p class="text-2xl font-bold text-gray-800">$950 MXN</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="mb-12 md:mb-16">
+                <h2 class="text-3xl font-bold text-gray-800 text-center mb-8">🌱 Gama Media</h2>
+                <p class="text-center text-gray-600 max-w-3xl mx-auto mb-10">
+                    Una excelente combinación de calidad y precio. Estos productos utilizan ingredientes efectivos para resultados notables, sin sacrificar la salud de tu cabello. Son la opción ideal para el cuidado diario.
+                </p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="card">
+                        <img src="https://placehold.co/400x400/B2B5C6/FFFFFF?text=Acondicionador+Hidratante" class="w-full h-auto rounded-lg mb-4" alt="Imagen de Acondicionador Hidratante">
+                        <h3 class="text-xl font-semibold mb-2">Acondicionador de Hidratación Intensa</h3>
+                        <p class="text-gray-600 mb-4">
+                            Restaura la hidratación, suaviza las cutículas y facilita el desenredado. Deja el cabello manejable y sin frizz.
+                        </p>
+                        <p class="text-2xl font-bold text-gray-800">$450 MXN</p>
+                    </div>
+                    <div class="card">
+                        <img src="https://placehold.co/400x400/B2B5C6/FFFFFF?text=Crema+para+Peinar" class="w-full h-auto rounded-lg mb-4" alt="Imagen de Crema para Peinar">
+                        <h3 class="text-xl font-semibold mb-2">Crema para Peinar con Protección Térmica</h3>
+                        <p class="text-gray-600 mb-4">
+                            Define rizos y ondas mientras protege el cabello del calor de secadoras y planchas. Aporta brillo natural.
+                        </p>
+                        <p class="text-2xl font-bold text-gray-800">$380 MXN</p>
+                    </div>
+                    <div class="card">
+                        <img src="https://placehold.co/400x400/B2B5C6/FFFFFF?text=Mascarilla+Reparadora" class="w-full h-auto rounded-lg mb-4" alt="Imagen de Mascarilla Reparadora">
+                        <h3 class="text-xl font-semibold mb-2">Mascarilla de Reparación Capilar</h3>
+                        <p class="text-gray-600 mb-4">
+                            Una fórmula nutritiva que ayuda a fortalecer el cabello debilitado por procesos químicos o el uso de herramientas de calor.
+                        </p>
+                        <p class="text-2xl font-bold text-gray-800">$550 MXN</p>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h2 class="text-3xl font-bold text-gray-800 text-center mb-8">💧 Gama Baja</h2>
+                <p class="text-center text-gray-600 max-w-3xl mx-auto mb-10">
+                    Productos accesibles que cumplen con la función básica de limpieza e hidratación. Son una base sólida para tu rutina diaria de cuidado, ideales para quienes buscan efectividad sin un gran costo.
+                </p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="card">
+                        <img src="https://placehold.co/400x400/A2CCD4/FFFFFF?text=Shampoo+Diario" class="w-full h-auto rounded-lg mb-4" alt="Imagen de Shampoo Diario">
+                        <h3 class="text-xl font-semibold mb-2">Shampoo para Uso Diario</h3>
+                        <p class="text-gray-600 mb-4">
+                            Limpia eficazmente el cabello y el cuero cabelludo, ideal para uso frecuente. Mantiene la sensación de frescura y limpieza.
+                        </p>
+                        <p class="text-2xl font-bold text-gray-800">$180 MXN</p>
+                    </div>
+                    <div class="card">
+                        <img src="https://placehold.co/400x400/A2CCD4/FFFFFF?text=Acondicionador+Basico" class="w-full h-auto rounded-lg mb-4" alt="Imagen de Acondicionador Basico">
+                        <h3 class="text-xl font-semibold mb-2">Acondicionador de Desenredo</h3>
+                        <p class="text-gray-600 mb-4">
+                            Suaviza el cabello, ayudando a desenredarlo con facilidad. Aporta brillo y una sensación de ligereza.
+                        </p>
+                        <p class="text-2xl font-bold text-gray-800">$150 MXN</p>
+                    </div>
+                    <div class="card">
+                        <img src="https://placehold.co/400x400/A2CCD4/FFFFFF?text=Crema+Modeladora" class="w-full h-auto rounded-lg mb-4" alt="Imagen de Crema Modeladora">
+                        <h3 class="text-xl font-semibold mb-2">Crema Modeladora Ligera</h3>
+                        <p class="text-gray-600 mb-4">
+                            Ayuda a controlar el frizz y a dar forma al peinado sin dejar residuos pesados. Ideal para un look natural.
+                        </p>
+                        <p class="text-2xl font-bold text-gray-800">$220 MXN</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="text-center mt-12 text-gray-500 text-sm">
+            <p>Selección y recomendaciones por tu estilista de confianza.</p>
+        </footer>
+
+    </div>
+</body>
+</html>
